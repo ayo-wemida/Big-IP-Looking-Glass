@@ -1,0 +1,18 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local collection configuration
+f5_hosts.txt
+.env
+.env.*
+
+# Generated inventory and reports
+output/
+*.pyc
+
+# Copilot workspace metadata
+.github/copilot-memories.jsonl
